@@ -6,22 +6,25 @@ logo. It applies to every design option.
 ## Name and logo
 - Business: **Strands of Grace**. Founder: **Lisa Brunson**.
 - Tagline (part of the logo): **"Your journey begins with you."**
-- The logo is the horizontal lotus-and-pearls design: a watercolour lotus in
-  pastel petals outlined in gold, a strand of pearls across it, and the
-  lettering in gold and rainbow gradients with flowing swashes.
-- Lisa has three logo versions. This is the horizontal one; the other two can
-  be swapped in later.
+- The logo is her final horizontal design (sent in her "Final Logos" email):
+  a pastel lotus outlined in gold holding a gold singing bowl with moon
+  phases, gold dots and swirls either side, and the lettering in gold and
+  rainbow gradients with flowing swashes. The tagline and a gold star rule sit
+  underneath.
+- Her other final files are the stacked logo (the big lotus with the bowl and
+  a strand of pearls, the wordmark under it) and the emblem. The site uses the
+  stacked logo's lotus on its own for the small mark and the icons.
 
 | File | Use |
 | --- | --- |
-| `assets/brand/sog-logo.webp` (1600 px) and `sog-logo-800.webp` | Full logo with tagline, transparent. Home hero, footer. |
-| `assets/brand/sog-logo-header.webp` (900 px) and `sog-logo-header-450.webp` | Same logo without the tagline, transparent. The site header. |
-| `assets/brand/sog-lotus.webp` | The lotus and pearls only, fading out at the bottom. Decoration, small marks. |
-| `assets/brand/emblem.webp`, `emblem-900.webp` | Her final emblem (the celestial woman with the singing bowl, the wordmark and tagline), 1448 x 1086 and 900 x 675, the artwork's own soft background kept and its outer edge feathered into the ivory. Shown above the home page heading. |
-| `assets/brand/sog-logo.png` | PNG fallback of the full logo (1200 px). |
-| `assets/brand/favicon-32.png`, `icon-192.png`, `icon-512.png`, `apple-touch-icon.png` | Browser and phone icons (the lotus). |
-| `assets/brand/og-image.jpg` | 1200 x 630 share image for link previews. |
-| `assets/brand/sog-logo-original.webp` | The logo exactly as Lisa sent it, white background. Keep for reference. |
+| `assets/brand/sog-logo-header.webp` (900 x 361) and `sog-logo-header-450.webp` | Her horizontal logo without the tagline and star rule, transparent. The site header. |
+| `assets/brand/sog-logo.webp` (1600 x 642) and `sog-logo-800.webp` | The same logo at footer size, transparent. The footer, where the tagline is set as text underneath. |
+| `assets/brand/sog-logo.png` | The full horizontal logo with tagline and star rule, transparent PNG, 1200 x 569. For anyone who needs the logo as one file. |
+| `assets/brand/sog-lotus.webp` | The lotus, singing bowl and pearls from her stacked logo, transparent, 600 x 458. The mark above the Our Story heading. |
+| `assets/brand/emblem.webp`, `emblem-900.webp` | Her final emblem (the celestial woman with the singing bowl, the wordmark and tagline), 1448 x 1086 and 900 x 675, the artwork's own soft background kept and its outer edge feathered into the ivory. Shown above the home page heading and on the Coming soon page. |
+| `assets/brand/favicon-32.png`, `icon-192.png`, `icon-512.png`, `apple-touch-icon.png` | Browser and phone icons: the lotus with the bowl. Transparent, except the Apple icon, which sits on warm ivory. |
+| `assets/brand/og-image.jpg` | 1200 x 630 share image for link previews: the full horizontal logo on a soft lavender-to-peach wash. |
+| `assets/brand/sog-logo-original.webp` | Her horizontal logo exactly as she sent it, white background. Keep for reference. |
 
 Never stretch, recolour, crop the lettering, or put the logo on a busy or dark
 ground. It is made to sit on warm ivory.
